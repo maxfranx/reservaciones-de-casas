@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>CasaNova</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <h1>CasaNova <span>Rentals</span></h1>
+</header>
+
+<div class="container">
+
+  <aside class="sidebar">
+    <h3>Filtros</h3>
+
+    <label>Buscar por nombre</label>
+    <input type="text" id="search" placeholder="Ej: Casa...">
+
+    <label>Precio Máximo: $<span id="priceValue">500</span></label>
+    <input type="range" id="priceRange" min="50" max="500" value="500">
+
+    <h3>Tu Reserva</h3>
+
+    <label>Check-in</label>
+    <input type="date" id="checkin">
+
+    <label>Check-out</label>
+    <input type="date" id="checkout">
+
+    <h4>Datos de pago</h4>
+    <input type="text" placeholder="Nombre del Titular">
+    <input type="text" placeholder="0000 0000 0000 0000">
+    <div class="row">
+      <input type="text" placeholder="MM/YY">
+      <input type="text" placeholder="CVC">
+    </div>
+
+    <button onclick="confirmar()">Confirmar y Pagar</button>
+  </aside>
+
+  <main class="cards" id="cards"></main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
